@@ -1,16 +1,13 @@
-## Hi there 👋
+# 空调
 
-<!--
-**zhuzhu2026-jpg/zhuzhu2026-jpg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+空调安装、维护保养与维修。厦门本地服务。
 
-Here are some ideas to get you started:
+这里整理一些空调维修资料和维修技巧，慢慢补充。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 维修资料
+
+- 待补充
+
+## 维修技巧
+
+- 待补充
